@@ -1,0 +1,22 @@
+# Java build files
+target/
+*.class
+*.jar
+*.war
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+db.properties
